@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Health Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <a href="/" class="logo">HealthAnalyzer</a>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/calculator">Calculator</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="hero card">
+            <h1>Smart Health Analyzer</h1>
+            <p>Discover your Body Mass Index (BMI), understand your daily caloric needs, and take the first step towards a healthier you.</p>
+            <a href="/calculator" class="btn btn-large">Check Your Health Score</a>
+        </div>
+
+        <div class="grid-2">
+            <div class="card">
+                <h2>What is BMI?</h2>
+                <p>Body Mass Index (BMI) is a person's weight in kilograms divided by the square of height in meters. A high BMI can indicate high body fatness. BMI screens for weight categories that may lead to health problems, but it does not diagnose the body fatness or health of an individual.</p>
+            </div>
+            
+            <div class="card">
+                <h2>BMI Categories</h2>
+                <ul>
+                    <li><strong class="yellow-text">Underweight:</strong> Less than 18.5</li>
+                    <li><strong class="green-text">Normal weight:</strong> 18.5 - 24.9</li>
+                    <li><strong class="yellow-text">Overweight:</strong> 25 - 29.9</li>
+                    <li><strong class="red-text">Obese:</strong> 30 or greater</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Understanding Calories</h2>
+            <p>Calories are a measure of energy. They refer to the amount of energy in foods and beverages, or the amount of energy you burn. Your body needs calories for just about everything it does, from circulating blood to running a marathon.</p>
+            <p>Consuming more calories than you burn leads to weight gain, while burning more than you consume leads to weight loss. Balancing your calorie intake with physical activity is key to maintaining a healthy BMI.</p>
+        </div>
+
+        <div class="grid-2">
+            <div class="card">
+                <h2>Obesity: Causes & Effects</h2>
+                <p>Obesity is a complex disease involving an excessive amount of body fat. It isn't just a cosmetic concern; it's a medical problem that increases the risk of other diseases and health problems.</p>
+                <ul>
+                    <li><strong>Causes:</strong> Inactivity, unhealthy diet, genetics, certain medications.</li>
+                    <li><strong>Effects:</strong> Heart disease, diabetes, high blood pressure, sleep apnea.</li>
+                    <li><strong>Prevention:</strong> Regular exercise, healthy eating plan, monitoring weight regularly.</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h2>Healthy Tips</h2>
+                <ul>
+                    <li>Eat a high-protein breakfast.</li>
+                    <li>Avoid sugary drinks and fruit juice.</li>
+                    <li>Drink water before meals.</li>
+                    <li>Choose weight-loss-friendly foods.</li>
+                    <li>Eat soluble fiber.</li>
+                    <li>Drink coffee or tea.</li>
+                    <li>Base your diet on whole foods.</li>
+                    <li>Get good quality sleep.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
